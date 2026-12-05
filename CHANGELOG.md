@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0.1](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/compare/v2.0.0...v2.0.1) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#146](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/issues/146)) ([ce06eff](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/commit/ce06eff84fbabfa5f52277613cbc2c8b46871100))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/issues/375)) ([#142](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/issues/142)) ([f79226c](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/commit/f79226c0b61317d5661363621192256170fbe677))
+
 ## [2.0.0](https://github.com/Coalfire-CF/terraform-azurerm-conditional-access/compare/v1.1.4...v2.0.0) (2026-10-21)
 
 
